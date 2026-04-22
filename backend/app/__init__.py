@@ -7,7 +7,7 @@ documented in ``docs/backend_crud_plan.md`` where API routers, services,
 repositories, and models are separated to match the university's governance
 expectations.
 """
-
+from .models.audit_log import AuditLog
 from .main import create_app
 
 __all__ = ["create_app"]
